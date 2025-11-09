@@ -75,3 +75,4 @@ export function searchDealerships(query: string): Dealership[] {
   )
 }
 
+

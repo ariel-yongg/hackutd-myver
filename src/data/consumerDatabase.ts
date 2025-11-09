@@ -95,3 +95,4 @@ export function getConnectedVendors(consumerId: number): number[] {
   return consumer ? consumer.connectedVendors : []
 }
 
+

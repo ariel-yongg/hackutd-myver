@@ -8,7 +8,7 @@ This application uses Google's Gemini API to fetch dealership information based 
 
 2. Create a `.env` file in the root directory:
    ```
-   VITE_GEMINI_API_KEY=your_api_key_here
+   VITE_GEMINI_API_KEY=AIzaSyCLuC498qEEppYbNcGmX5yCAdk37V3y7Nw
    ```
 
 3. The application will automatically use the API key when available. If no key is provided, it will fall back to mock data.
@@ -85,4 +85,5 @@ To add VINs to existing cars, you can:
 - The Gemini API integration includes error handling and falls back to mock data if the API call fails
 - Distance calculation is currently mocked - in production, you'd want to use a proper geocoding service
 - The system caches dealership information in the in-memory database to avoid redundant API calls
+
 

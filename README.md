@@ -1,3 +1,71 @@
+# CarMatch - Frontend & Backend
+
+A React + TypeScript + Vite frontend application with a Python Flask backend for secure Gemini API integration.
+
+## Quick Start
+
+### Backend Setup
+
+1. Navigate to the backend directory:
+   ```bash
+   cd backend
+   ```
+
+2. Install Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+   
+   Or use the provided scripts:
+   - **Windows**: `run.bat`
+   - **Linux/Mac**: `chmod +x run.sh && ./run.sh`
+
+3. Create a `.env` file in the `backend` directory:
+   ```bash
+   cp .env.example .env
+   ```
+
+4. Add your Gemini API key to `.env`:
+   ```
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+5. Start the backend server:
+   ```bash
+   python app.py
+   ```
+   
+   The backend will run on `http://localhost:5000`
+
+### Frontend Setup
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. (Optional) If your backend is running on a different URL, create a `.env` file in the root directory:
+   ```
+   VITE_BACKEND_URL=http://localhost:5000
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Project Structure
+
+- `backend/` - Python Flask API server for Gemini integration
+- `src/` - React frontend application
+- `src/services/geminiService.ts` - Frontend service that calls the backend API
+
+## Backend API
+
+See [backend/README.md](./backend/README.md) for detailed API documentation.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
